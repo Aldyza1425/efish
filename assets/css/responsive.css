@@ -1,0 +1,2 @@
+@media (max-width:920px){.btn.menu-btn{display:inline-flex}.nav-links{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--bg2);border-bottom:1px solid var(--border);padding:.6rem 1rem}.nav-links.open{display:flex}.nav-links a{padding:.7rem}}
+@media (max-width:700px){.two{grid-template-columns:1fr}.grid{grid-template-columns:1fr}h1{font-size:1.6rem}table{min-width:520px}}

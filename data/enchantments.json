@@ -1,0 +1,3151 @@
+[
+  {
+    "id": "abyssal",
+    "name": "Abyssal",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "20% mutasi Abyssal",
+      "80% peluang berat 1,3x; 20% peluang 0,6x"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 5,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "+5% peluang Shiny & Sparkling"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "blood-reckoning",
+    "name": "Blood Reckoning",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "Mengorbankan health untuk peluang mutasi Sanguine (5x)"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "breezed",
+    "name": "Breezed",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 100,
+        "unit": "percent",
+        "condition": "windy"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 40,
+        "unit": "percent",
+        "condition": "windy"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 20,
+        "unit": "percent",
+        "condition": "windy"
+      },
+      {
+        "stat": "luck",
+        "value": 50,
+        "unit": "percent",
+        "condition": "!windy"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 20,
+        "unit": "percent",
+        "condition": "!windy"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent",
+        "condition": "!windy"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": "Sumber lama mencantumkan angka berbeda. Cek ulang di game."
+  },
+  {
+    "id": "chaotic",
+    "name": "Chaotic",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 12,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "12% mutasi Chaotic (6,2x)",
+      "Sesekali menusuk (stab)"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "chronos",
+    "name": "Chronos",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "Tiap 2,5 detik, 50% peluang menghentikan ikan 3 detik"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "clever",
+    "name": "Clever",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "XP 2,25x"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "controlled",
+    "name": "Controlled",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "control",
+        "value": 0.15,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "divine",
+    "name": "Divine",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 50,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 20,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 25,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": "Sumber lain menulis +45% Luck dan +20% Lure Speed."
+  },
+  {
+    "id": "flashline",
+    "name": "Flashline",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "25% peluang +100% progress, 75% peluang +15% progress"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "ghastly",
+    "name": "Ghastly",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "Semua ikan Translucent",
+      "10% tangkapan ganda"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "hasty",
+    "name": "Hasty",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "lureSpeed",
+        "value": 55,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "insight",
+    "name": "Insight",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "lureSpeed",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "XP 1,5x",
+      "30% mutasi Purified"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "long",
+    "name": "Long",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": 35,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 15,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "+50 studs jarak lempar"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "lucky",
+    "name": "Lucky",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 50,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "momentum",
+    "name": "Momentum",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "+2% progress/resilience/lure per Perfect Catch, -4% per tangkapan biasa, maks +40%"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "mutated",
+    "name": "Mutated",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 90,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "noir",
+    "name": "Noir",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "50% mutasi Albino/Darkened",
+      "+20% ukuran"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "quality",
+    "name": "Quality",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "lureSpeed",
+        "value": 20,
+        "unit": "percent"
+      },
+      {
+        "stat": "luck",
+        "value": 20,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 5,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "resilient",
+    "name": "Resilient",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": 35,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "+10% size boost"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "scavenger",
+    "name": "Scavenger",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "3x peluang Enchant Relic/Nuke/Map/Thread",
+      "1,75x Exalted Relic",
+      "1,5x Atomic Nuke"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "scrapper",
+    "name": "Scrapper",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "60% peluang umpan tidak terpakai"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "sea-king",
+    "name": "Sea King",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "Bonus ukuran per tangkapan"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "steady",
+    "name": "Steady",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "control",
+        "value": 0.05,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [
+      "+20% progress saat reeling"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "storming",
+    "name": "Storming",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 100,
+        "unit": "percent",
+        "condition": "rain"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 50,
+        "unit": "percent",
+        "condition": "rain"
+      },
+      {
+        "stat": "luck",
+        "value": 50,
+        "unit": "percent",
+        "condition": "!rain"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 25,
+        "unit": "percent",
+        "condition": "!rain"
+      }
+    ],
+    "extraEffects": [
+      "Peluang Electric: 50% saat hujan, 25% tanpa hujan"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": "Sumber lama mencantumkan angka berbeda. Cek ulang di game."
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "lureSpeed",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "unbreakable",
+    "name": "Unbreakable",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "maxKg",
+        "value": 10000,
+        "unit": "flat"
+      },
+      {
+        "stat": "control",
+        "value": 0.1,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [
+      "+50 durability"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "wormhole",
+    "name": "Wormhole",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "80% peluang menangkap dari lokasi acak"
+    ],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "type": "primary",
+    "group": "Regular",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "disturbance",
+        "value": 2,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "enchant-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "anomalous",
+    "name": "Anomalous",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "duplicateChance",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "Duplikat mendapat mutasi Anomalous (5,55x)"
+    ],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "ferocious",
+    "name": "Ferocious",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "disturbance",
+        "value": 4,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "herculean",
+    "name": "Herculean",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "maxKg",
+        "value": 25000,
+        "unit": "flat"
+      },
+      {
+        "stat": "control",
+        "value": 0.2,
+        "unit": "flat"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "immortal",
+    "name": "Immortal",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 75,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "mystical",
+    "name": "Mystical",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 45,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "piercing",
+    "name": "Piercing",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 15,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "30% peluang menusuk ikan saat reeling"
+    ],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "quantum",
+    "name": "Quantum",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 25,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "25% mutasi Subspace (6,4x)"
+    ],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "sea-overlord",
+    "name": "Sea Overlord",
+    "type": "primary",
+    "group": "Exalted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 40,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "exalted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "cryogenic",
+    "name": "Cryogenic",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [],
+    "extraEffects": [
+      "Peluang kecil membekukan ikan yang terpancing"
+    ],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "glittered",
+    "name": "Glittered",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [],
+    "extraEffects": [
+      "+3% Shiny & Sparkling"
+    ],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "overclocked",
+    "name": "Overclocked",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 5,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "sea-prince",
+    "name": "Sea Prince",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 15,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "tenacity",
+    "name": "Tenacity",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [],
+    "extraEffects": [
+      "+20% progress per snapped reel berturut-turut (menumpuk)"
+    ],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "tryhard",
+    "name": "Tryhard",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": -0.1,
+        "unit": "flat"
+      },
+      {
+        "stat": "maxKg",
+        "value": 50000,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "vicious",
+    "name": "Vicious",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [
+      {
+        "stat": "disturbance",
+        "value": 1,
+        "unit": "flat"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "wise",
+    "name": "Wise",
+    "type": "secondary",
+    "group": "Cosmic",
+    "slotType": "secondary",
+    "effects": [],
+    "extraEffects": [
+      "XP 1,2x setelah tangkapan"
+    ],
+    "relicId": "cosmic-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "rage",
+    "name": "Rage",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": -50,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": -20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "25% per gerakan menusuk untuk +8% progress"
+    ],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "greed",
+    "name": "Greed",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 50,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": -30,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": -5,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "fractured",
+    "name": "Fractured",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 50,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": -0.1,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "pharaohs-curse",
+    "name": "Pharaoh's Curse",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 25,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "25% mutasi Sandy"
+    ],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "putrid",
+    "name": "Putrid",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": -10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "weak",
+    "name": "Weak",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": -10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "wobbly",
+    "name": "Wobbly",
+    "type": "primary",
+    "group": "Twisted",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "control",
+        "value": -0.05,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "steady-crown",
+    "name": "Steady Crown",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": 0.1,
+        "unit": "flat"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 25,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic"
+    ]
+  },
+  {
+    "id": "glimmering-crown",
+    "name": "Glimmering Crown",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [],
+    "extraEffects": [
+      "+20% peluang semua mutasi",
+      "+10% peluang Shiny/Sparkling"
+    ],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic"
+    ]
+  },
+  {
+    "id": "stonewake-crown",
+    "name": "Stonewake Crown",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": 35,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "Mengurangi gerakan ikan"
+    ],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic"
+    ]
+  },
+  {
+    "id": "immortal-might",
+    "name": "Immortal Might",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 90,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 35,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic"
+    ]
+  },
+  {
+    "id": "magnitude-might",
+    "name": "Magnitude Might",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": 0.25,
+        "unit": "flat"
+      },
+      {
+        "stat": "resilience",
+        "value": 35,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic"
+    ]
+  },
+  {
+    "id": "swift-might",
+    "name": "Swift Might",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "lureSpeed",
+        "value": 55,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 50,
+        "unit": "percent"
+      },
+      {
+        "stat": "forcedProgressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic"
+    ]
+  },
+  {
+    "id": "menacing-spirit",
+    "name": "Menacing Spirit",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "disturbance",
+        "value": 7,
+        "unit": "flat"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "30% per gerakan ikan: slash +6% progress, stun 0,35 dtk"
+    ],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ]
+  },
+  {
+    "id": "starforged-spirit",
+    "name": "Starforged Spirit",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "resilience",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "forcedProgressSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 65,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ]
+  },
+  {
+    "id": "propensity-spirit",
+    "name": "Propensity Spirit",
+    "type": "sovereign",
+    "group": "Sovereign",
+    "slotType": "both",
+    "effects": [
+      {
+        "stat": "duplicateChance",
+        "value": 15,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "15% peluang membekukan ikan",
+      "Duplikat mendapat mutasi Sovereign",
+      "Tiap 0,8 dtk, 35% slash +5% progress, stun 0,2 dtk"
+    ],
+    "relicId": "sovereign-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null,
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ]
+  },
+  {
+    "id": "blessed-song",
+    "name": "Blessed Song",
+    "type": "primary",
+    "group": "Quest",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 20,
+        "unit": "percent"
+      },
+      {
+        "stat": "trueProgressSpeed",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "song-of-the-deep",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "invincible",
+    "name": "Invincible",
+    "type": "primary",
+    "group": "Quest",
+    "slotType": "primary",
+    "effects": [],
+    "extraEffects": [
+      "200 durability (Lava, Noxious Fluid, Brine)",
+      "Max Kg tak terbatas"
+    ],
+    "relicId": "invincible-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "dune",
+    "name": "Dune",
+    "type": "primary",
+    "group": "Quest",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "duplicateChance",
+        "value": 5,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "Max Kg tak terbatas",
+      "Memancing di pasir Drylands",
+      "Duplikat Dune"
+    ],
+    "relicId": null,
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "eerie",
+    "name": "Eerie",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Eerie"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "frightful",
+    "name": "Frightful",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 50,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": -20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Frightful"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "spooky",
+    "name": "Spooky",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": 0.1,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Spooky",
+      "Kemampuan stab"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "peppermint",
+    "name": "Peppermint",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "luck",
+        "value": 25,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Peppermint",
+      "Stab +1% progress"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "merry",
+    "name": "Merry",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 35,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 35,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Merry"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "gingerbread",
+    "name": "Gingerbread",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 40,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 20,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Gingerbread"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "santa",
+    "name": "Santa",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "30% untuk 4 jenis mutasi"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "cupid",
+    "name": "Cupid",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 25,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Sweet"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "valentines",
+    "name": "Valentine's",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 45,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "45% untuk 3 jenis mutasi"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "beached",
+    "name": "Beached",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "duplicateChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Beached",
+      "Duplikat Sandy"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "paradise",
+    "name": "Paradise",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 40,
+        "unit": "percent"
+      },
+      {
+        "stat": "luck",
+        "value": 60,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Paradise"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "tropical",
+    "name": "Tropical",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "forcedProgressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "35% per gerakan slash +7% progress, stun 0,4 dtk",
+      "10% mutasi Tropical"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "doomed",
+    "name": "Doomed",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": -0.15,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Doomed",
+      "6% per detik slash +20% progress, stun 0,6 dtk"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "eldritch",
+    "name": "Eldritch",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Eldritch",
+      "Menarik ikan ke control bar",
+      "Trait FischFright 3 acak"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "grim",
+    "name": "Grim",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": -10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Grim",
+      "+15% progress awal"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "vile",
+    "name": "Vile",
+    "type": "primary",
+    "group": "Limited",
+    "slotType": "primary",
+    "effects": [
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "forcedProgressSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": -10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Vile"
+    ],
+    "relicId": "limited-relic",
+    "pillar": null,
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "rblxguide: Enchants (data Fisch Wiki)",
+        "url": "https://rblxguide.com/games/fisch/enchants"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-frightful",
+    "name": "Frightful",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 20,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": -10,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Frightful"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-spooky",
+    "name": "Spooky",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "control",
+        "value": 0.05,
+        "unit": "flat"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Spooky"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-eerie",
+    "name": "Eerie",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Eerie"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-festive",
+    "name": "Festive",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% Merry/Gingerbread/Peppermint"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-santa",
+    "name": "Santa",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "fishWeight",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "progressSpeed",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% Santa/Jingle Bell/Merry/Gingerbread/Peppermint"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-cupid",
+    "name": "Cupid",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "lureSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Sweet"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-valentines",
+    "name": "Valentine's",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "resilience",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% Lovely/Sweet/Candy"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-paradise",
+    "name": "Paradise",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "luck",
+        "value": 15,
+        "unit": "percent"
+      },
+      {
+        "stat": "fishWeight",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Paradise"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-beached",
+    "name": "Beached",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Beached"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-tropical",
+    "name": "Tropical",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "forcedProgressSpeed",
+        "value": 5,
+        "unit": "percent"
+      },
+      {
+        "stat": "mutationChance",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [
+      "10% mutasi Tropical"
+    ],
+    "relicId": "limited-relic",
+    "pillar": "limited",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-sanctified",
+    "name": "Sanctified",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 10,
+        "unit": "percent"
+      },
+      {
+        "stat": "trueProgressSpeed",
+        "value": 10,
+        "unit": "percent"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": null,
+    "pillar": "quest",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-sifting",
+    "name": "Sifting",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [],
+    "extraEffects": [
+      "Tanpa batas Max Kg",
+      "Memancing di Drylands"
+    ],
+    "relicId": null,
+    "pillar": "quest",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-unshakeable",
+    "name": "Unshakeable",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [],
+    "extraEffects": [
+      "Tanpa batas Max Kg",
+      "+200 durability"
+    ],
+    "relicId": null,
+    "pillar": "quest",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-twisted",
+    "name": "Twisted",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [
+      {
+        "stat": "progressSpeed",
+        "value": 30,
+        "unit": "percent"
+      },
+      {
+        "stat": "control",
+        "value": -0.1,
+        "unit": "flat"
+      }
+    ],
+    "extraEffects": [],
+    "relicId": "twisted-relic",
+    "pillar": "twisted",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  },
+  {
+    "id": "affix-crested",
+    "name": "Crested",
+    "type": "affix",
+    "group": "Affix",
+    "slotType": "affix",
+    "effects": [],
+    "extraEffects": [
+      "Ikan bergerak 15% lebih lambat",
+      "Tanpa penalti slash"
+    ],
+    "relicId": "twisted-relic",
+    "pillar": "twisted",
+    "verified": false,
+    "status": "community",
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31",
+    "note": null
+  }
+]

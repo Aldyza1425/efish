@@ -1,0 +1,366 @@
+[
+  {
+    "id": "halibut-harpoon",
+    "name": "Halibut Harpoon",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/halibut-harpoon.png",
+    "description": "Rod endgame dengan luck tinggi dan harpoon saat reeling.",
+    "passive": "+20% Fish Weight. 15-35 harpoon tiap 5 detik (+1% progress per kena); 15 kena melipatgandakan berat 1,7x. Mutasi Bathyal 7x, Thalassic 9x, Hadal 11x (masing-masing 20%).",
+    "stats": {
+      "lureSpeed": 132,
+      "luck": 288,
+      "control": 0.1,
+      "resilience": 56,
+      "maxKg": "Infinite",
+      "progressSpeed": null
+    },
+    "obtainMethod": "50.000.000C$, level 1000, Monty's Lab",
+    "notes": "CixGaming menyebut rod ini sudah tidak bisa didapat, FischDB menyebut masih bisa.",
+    "featured": true,
+    "source": [
+      {
+        "title": "Fisch Fandom: Halibut Harpoon",
+        "url": "https://fisch.fandom.com/wiki/Halibut_Harpoon"
+      },
+      {
+        "title": "Beebom: Rods Fischmas 2026",
+        "url": "https://beebom.com/best-fisch-rods-to-wish-fischmas-2026-update/"
+      },
+      {
+        "title": "FischDB: Halibut Harpoon",
+        "url": "https://fischdb.com/rods/halibut-harpoon"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "masterline",
+    "name": "Masterline Rod",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/masterline.png",
+    "description": "Meniru efek rod yang sudah di-mastery.",
+    "passive": "Menyalin passive rod yang sudah di-mastery; dapat memberi mutasi Ascended.",
+    "stats": {
+      "lureSpeed": 1000,
+      "luck": 350,
+      "control": 0.2,
+      "resilience": 50,
+      "maxKg": "Infinite",
+      "progressSpeed": null
+    },
+    "obtainMethod": "Questline Mastery",
+    "notes": "Sumber berbeda soal Control (0,15 lama, 0,20 setelah buff).",
+    "featured": true,
+    "source": [
+      {
+        "title": "StealthyGaming: Rod Tier List",
+        "url": "https://stealthygaming.com/fisch-rod-tier-list/"
+      },
+      {
+        "title": "CixGaming: Top 10 Rods",
+        "url": "https://cixgaming.com/articles/fisch-top-10-best-rods/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "olympian-godbreaker",
+    "name": "Olympian Godbreaker",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/olympian-godbreaker.png",
+    "description": "Rod penghasil uang dengan Starcaller Cry.",
+    "passive": "+35% Progress Speed; Cragged (7x) dan Gravitas (9,81x) masing-masing 30%; Starcaller Cry 30% memberi 2-5 ikan tambahan.",
+    "stats": {
+      "lureSpeed": 98.1,
+      "luck": 265,
+      "control": 0.18,
+      "resilience": 19.81,
+      "maxKg": "Infinite",
+      "progressSpeed": 35
+    },
+    "obtainMethod": "50.000.000C$, level 981, Olympian Fissure",
+    "notes": null,
+    "featured": true,
+    "source": [
+      {
+        "title": "StealthyGaming: Rod Tier List",
+        "url": "https://stealthygaming.com/fisch-rod-tier-list/"
+      },
+      {
+        "title": "Fisch Wiki (fan): Olympian Godbreaker",
+        "url": "https://www.fischwiki.wiki/en/rods/fisch-olympian-godbreaker"
+      },
+      {
+        "title": "CixGaming: Top 10 Rods",
+        "url": "https://cixgaming.com/articles/fisch-top-10-best-rods/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "black-fairy",
+    "name": "Black Fairy",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/black-fairy.png",
+    "description": "Berat ikan dibayar dua kali: ikan dan soul.",
+    "passive": "Berat ikan menghasilkan uang dari ikan dan dari soul.",
+    "stats": {
+      "lureSpeed": 188,
+      "luck": 288,
+      "control": 0.08,
+      "resilience": 28,
+      "maxKg": "Infinite",
+      "progressSpeed": null
+    },
+    "obtainMethod": null,
+    "notes": "CixGaming menyebut rod ini sudah tidak bisa didapat.",
+    "featured": true,
+    "source": [
+      {
+        "title": "CixGaming: Top 10 Rods",
+        "url": "https://cixgaming.com/articles/fisch-top-10-best-rods/"
+      },
+      {
+        "title": "CixGaming: Black Fairy Enchants",
+        "url": "https://cixgaming.com/articles/fisch-black-fairy-best-enchants/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "requiem",
+    "name": "Requiem",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/requiem.png",
+    "description": "Rod endgame konten Tidefall.",
+    "passive": null,
+    "stats": {
+      "lureSpeed": 120,
+      "luck": 277,
+      "control": null,
+      "resilience": 63,
+      "maxKg": null,
+      "progressSpeed": null
+    },
+    "obtainMethod": null,
+    "notes": "Control dan Max Kg belum dikonfirmasi.",
+    "featured": false,
+    "source": [
+      {
+        "title": "fischipedia.com: Best Rods",
+        "url": "https://fischipedia.com/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "fabulous-rod",
+    "name": "Fabulous Rod",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/fabulous-rod.png",
+    "description": "Rod dengan stab pada progress bar.",
+    "passive": "25% stab +1,5 tiap 0,25 dtk; tiap 3 stab +100% progress speed dan +0,2 control; 26% mutasi Fabulous (16,5x).",
+    "stats": {
+      "lureSpeed": 100,
+      "luck": null,
+      "control": 0,
+      "resilience": 50,
+      "maxKg": "Infinite",
+      "progressSpeed": null
+    },
+    "obtainMethod": null,
+    "notes": "Luck belum pasti: Fandom menulis 500%, sumber lain 300%.",
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      },
+      {
+        "title": "fischipedia.com: Best Rods",
+        "url": "https://fischipedia.com/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "dreambreaker",
+    "name": "Dreambreaker",
+    "rarity": null,
+    "category": "Endgame",
+    "image": "assets/images/rods/dreambreaker.png",
+    "description": "Rod serba bisa.",
+    "passive": "Mengubah ukuran ikan; peluang Distraught dan slash.",
+    "stats": {
+      "lureSpeed": 120,
+      "luck": 215,
+      "control": 0.23,
+      "resilience": 66,
+      "maxKg": "Infinite",
+      "progressSpeed": null
+    },
+    "obtainMethod": "5.000.000C$",
+    "notes": null,
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "elder-mossripper",
+    "name": "Elder Mossripper",
+    "rarity": null,
+    "category": "Mid-Late",
+    "image": "assets/images/rods/elder-mossripper.png",
+    "description": "Bonus berat dan progress bawaan.",
+    "passive": "+45% berat; Shrouded 20% (7,5x); Mossy 5% (16,5x); +30% Progress Speed.",
+    "stats": {
+      "lureSpeed": 90,
+      "luck": 215,
+      "control": 0.2,
+      "resilience": 50,
+      "maxKg": "Infinite",
+      "progressSpeed": 30
+    },
+    "obtainMethod": "350.000C$",
+    "notes": null,
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "trident-rod",
+    "name": "Trident Rod",
+    "rarity": null,
+    "category": "Mid",
+    "image": "assets/images/rods/trident-rod.png",
+    "description": "Menusuk ikan untuk progress.",
+    "passive": "25% per gerakan ikan: stab +6% progress; 30% mutasi Atlantean (3x).",
+    "stats": {
+      "lureSpeed": null,
+      "luck": 150,
+      "control": 0.05,
+      "resilience": 0,
+      "maxKg": 6000,
+      "progressSpeed": null
+    },
+    "obtainMethod": "150.000C$",
+    "notes": "Lure Speed berbeda antar sumber (20%, 25%, 35%).",
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "kraken-rod",
+    "name": "Kraken Rod",
+    "rarity": null,
+    "category": "Mid-Late",
+    "image": "assets/images/rods/kraken-rod.png",
+    "description": "Peluang tangkapan ganda.",
+    "passive": "Tiap 5 tangkapan memberi ikan bestiary acak; 20% tangkapan ganda; 10% ganda Tentacle Surge (10x).",
+    "stats": {
+      "lureSpeed": 60,
+      "luck": 185,
+      "control": 0.2,
+      "resilience": 15,
+      "maxKg": 115000,
+      "progressSpeed": null
+    },
+    "obtainMethod": "950.000C$",
+    "notes": null,
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "heavens-rod",
+    "name": "Heaven's Rod",
+    "rarity": null,
+    "category": "Mid-Late",
+    "image": "assets/images/rods/heavens-rod.png",
+    "description": "Mutasi Heavenly.",
+    "passive": "35% mutasi Heavenly (6x).",
+    "stats": {
+      "lureSpeed": 40,
+      "luck": 225,
+      "control": 0.2,
+      "resilience": 30,
+      "maxKg": 200000,
+      "progressSpeed": null
+    },
+    "obtainMethod": "1.750.000C$",
+    "notes": null,
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "ethereal-prism-rod",
+    "name": "Ethereal Prism Rod",
+    "rarity": null,
+    "category": "Mid-Late",
+    "image": "assets/images/rods/ethereal-prism-rod.png",
+    "description": "Peluang Prismize tinggi.",
+    "passive": "50% mutasi Prismize (8x).",
+    "stats": {
+      "lureSpeed": 95,
+      "luck": 195,
+      "control": 0.25,
+      "resilience": 40,
+      "maxKg": null,
+      "progressSpeed": null
+    },
+    "obtainMethod": null,
+    "notes": "Harga dan Max Kg berbeda antar sumber.",
+    "featured": false,
+    "source": [
+      {
+        "title": "Fisch Fandom: Fishing Rods",
+        "url": "https://fisch.fandom.com/wiki/Fishing_Rods"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  }
+]

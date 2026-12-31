@@ -1,0 +1,219 @@
+[
+  {
+    "id": "intro",
+    "title": "Introduction to Enchanting",
+    "body": [
+      "Enchanting mengubah rod dengan menambah statistik, peluang mutasi, atau kemampuan baru. Jenis relic yang dipakai menentukan kumpulan hasil, dan hasilnya acak."
+    ],
+    "table": [
+      [
+        "Relic",
+        "Hasil"
+      ],
+      [
+        "Enchant",
+        "29 enchant Regular"
+      ],
+      [
+        "Exalted",
+        "8 enchant kuat"
+      ],
+      [
+        "Cosmic",
+        "8 enchant secondary"
+      ],
+      [
+        "Twisted",
+        "7 enchant dengan trade-off"
+      ],
+      [
+        "Sovereign",
+        "9 enchant dua slot"
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "relics",
+    "title": "How to Get Relics",
+    "body": [
+      "Exalted dan Sovereign bisa dipancing dengan peluang kecil. Twisted dibeli dari Merlin. Cosmic terutama dari Fallen Star saat Starfall."
+    ],
+    "table": [
+      [
+        "Relic",
+        "Sumber utama"
+      ],
+      [
+        "Exalted",
+        "1/2000 saat memancing"
+      ],
+      [
+        "Sovereign",
+        "1/10.000; 1/150 di Beam Pool"
+      ],
+      [
+        "Twisted",
+        "Merlin 500.000C$"
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "how",
+    "title": "How to Enchant a Rod",
+    "body": [
+      "1. Equip rod yang ingin di-enchant.",
+      "2. Bawa relic ke Keepers Altar di bawah Statue of Sovereignty.",
+      "3. Enchant biasa dilakukan pada malam hari.",
+      "4. Hasil diacak dari kumpulan sesuai relic."
+    ],
+    "table": null,
+    "example": "Exalted Relic memberi 1 dari 8 enchant Exalted."
+  },
+  {
+    "id": "slots",
+    "title": "Primary vs Secondary",
+    "body": [
+      "Primary dan Secondary adalah dua slot berbeda yang menumpuk. Secondary berasal dari Cosmic Relic."
+    ],
+    "table": [
+      [
+        "Slot",
+        "Contoh"
+      ],
+      [
+        "Primary",
+        "Herculean, Greed, Divine"
+      ],
+      [
+        "Secondary",
+        "Sea Prince, Vicious"
+      ]
+    ],
+    "example": "Greed (primary) + Sea Prince (secondary)."
+  },
+  {
+    "id": "sovereign",
+    "title": "Sovereign Enchanting",
+    "body": [
+      "Dilakukan di Keepers Altar saat Power Burst. Enchant Relic selalu wajib. Sovereign menonaktifkan primary dan secondary. Bisa dilepas dan dipasang lagi lewat Keeper Warden.",
+      "Saat rod Keeperbound, relic di altar mengisi Power Level; pada 0% efek enchant tinggal setengah."
+    ],
+    "table": [
+      [
+        "Set",
+        "Relic di pilar"
+      ],
+      [
+        "Crown",
+        "Enchant"
+      ],
+      [
+        "Might",
+        "Enchant + Exalted"
+      ],
+      [
+        "Spirit",
+        "Enchant + Exalted + Cosmic"
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "affix",
+    "title": "Sovereign Affixes",
+    "body": [
+      "Affix adalah efek tambahan, maksimal tiga, satu per pilar Twisted, Quest, dan Limited. Affix bukan primary atau secondary."
+    ],
+    "table": [
+      [
+        "Pilar",
+        "Affix"
+      ],
+      [
+        "Twisted (Keeper Lv 3)",
+        "Twisted, Crested"
+      ],
+      [
+        "Quest",
+        "Sanctified, Sifting, Unshakeable"
+      ],
+      [
+        "Limited (Keeper Lv 4)",
+        "Santa, Cupid, Eerie, dll."
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "stats",
+    "title": "Understanding Rod Statistics",
+    "body": [
+      "Statistik rod menentukan seberapa cepat ikan menggigit dan semudah apa ditarik."
+    ],
+    "table": [
+      [
+        "Stat",
+        "Fungsi"
+      ],
+      [
+        "Lure Speed",
+        "Kecepatan ikan menggigit"
+      ],
+      [
+        "Luck",
+        "Peluang ikan lebih langka"
+      ],
+      [
+        "Control",
+        "Lebar control bar"
+      ],
+      [
+        "Resilience",
+        "Meredam gerakan ikan"
+      ],
+      [
+        "Max Kg",
+        "Batas berat ikan"
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "progress",
+    "title": "Understanding Progress Speed",
+    "body": [
+      "Progress Speed, True Progress Speed, dan Forced Progress Speed adalah stat berbeda. Jangan disamakan atau dijumlahkan menjadi satu angka. Rumus internalnya belum diverifikasi di sini."
+    ],
+    "table": null,
+    "example": "Sanctified: +10% Progress Speed dan +10% True Progress Speed."
+  },
+  {
+    "id": "hvm",
+    "title": "Hunting vs Money Making",
+    "body": [
+      "Hunting mengutamakan efisiensi menangkap ikan sulit. Money Making mengutamakan nilai jual tiap tangkapan."
+    ],
+    "table": [
+      [
+        "Hunting",
+        "Money Making"
+      ],
+      [
+        "Progress, Resilience, Control",
+        "Mutasi, berat, duplikat"
+      ]
+    ],
+    "example": null
+  },
+  {
+    "id": "choose",
+    "title": "How to Choose a Build",
+    "body": [
+      "Tentukan tujuan, lihat kelemahan rod (Control, Resilience, Luck), lalu cek relic yang kamu punya. Jangan memilih hanya dari total angka."
+    ],
+    "table": null,
+    "example": "Rod dengan Resilience rendah terbantu oleh Crested."
+  }
+]

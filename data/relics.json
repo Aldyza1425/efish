@@ -1,0 +1,389 @@
+[
+  {
+    "id": "enchant-relic",
+    "name": "Enchant Relic",
+    "category": "Regular",
+    "rarity": null,
+    "image": "assets/images/relics/enchant-relic.png",
+    "description": "Relic dasar untuk enchantment Regular (slot primary).",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": null,
+      "maxWeight": null,
+      "valuePerKg": null,
+      "averageValue": null,
+      "baseXp": null
+    },
+    "obtainMethod": null,
+    "location": null,
+    "availability": "Obtainable",
+    "limited": false,
+    "dropChance": null,
+    "eventInfo": null,
+    "notes": "Cara mendapatkan dan statistik belum diperiksa.",
+    "enchantments": [
+      "abyssal",
+      "blessed",
+      "blood-reckoning",
+      "breezed",
+      "chaotic",
+      "chronos",
+      "clever",
+      "controlled",
+      "divine",
+      "flashline",
+      "ghastly",
+      "hasty",
+      "insight",
+      "long",
+      "lucky",
+      "momentum",
+      "mutated",
+      "noir",
+      "quality",
+      "resilient",
+      "scavenger",
+      "scrapper",
+      "sea-king",
+      "steady",
+      "storming",
+      "swift",
+      "unbreakable",
+      "wormhole",
+      "hunter"
+    ],
+    "source": [
+      {
+        "title": "FischCalculator: Enchantments",
+        "url": "https://fischcalculator.com/guides/enchantments/"
+      },
+      {
+        "title": "rblxguide: How to Get Relics",
+        "url": "https://rblxguide.com/games/fisch/updates/how-to-get-relics"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "exalted-relic",
+    "name": "Exalted Relic",
+    "category": "Exalted",
+    "rarity": null,
+    "image": "assets/images/relics/exalted-relic.png",
+    "description": "Memberi enchantment primary yang lebih kuat.",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": 21,
+      "maxWeight": null,
+      "valuePerKg": 571.43,
+      "averageValue": 12000,
+      "baseXp": null
+    },
+    "obtainMethod": "Memancing di perairan mana pun; Daily Shopkeeper (110.000C$, 12,56%); quest.",
+    "location": "Semua perairan",
+    "availability": "Obtainable",
+    "limited": false,
+    "dropChance": "1/2000 (0,05%)",
+    "eventInfo": null,
+    "notes": null,
+    "enchantments": [
+      "anomalous",
+      "ferocious",
+      "herculean",
+      "immortal",
+      "mystical",
+      "piercing",
+      "quantum",
+      "sea-overlord"
+    ],
+    "source": [
+      {
+        "title": "Fisch Wiki: Exalted Relic",
+        "url": "https://fischipedia.org/wiki/Exalted_Relic"
+      },
+      {
+        "title": "Fisch Wiki: Enchanting",
+        "url": "https://fischipedia.org/wiki/Enchanting"
+      },
+      {
+        "title": "Bloxodes: Relics",
+        "url": "https://bloxodes.com/wiki/fisch/relics"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "cosmic-relic",
+    "name": "Cosmic Relic",
+    "category": "Cosmic",
+    "rarity": null,
+    "image": "assets/images/relics/cosmic-relic.png",
+    "description": "Memberi enchantment secondary yang menumpuk dengan primary.",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": 50,
+      "maxWeight": null,
+      "valuePerKg": 400,
+      "averageValue": 20000,
+      "baseXp": null
+    },
+    "obtainMethod": "Fallen Star saat Starfall; Rod of the Cosmos; quest, challenge, shop.",
+    "location": null,
+    "availability": "Obtainable",
+    "limited": false,
+    "dropChance": null,
+    "eventInfo": null,
+    "notes": "Peluang dari Fallen Star ditulis 20% di satu halaman wiki dan 10% di halaman lain.",
+    "enchantments": [
+      "cryogenic",
+      "glittered",
+      "overclocked",
+      "sea-prince",
+      "tenacity",
+      "tryhard",
+      "vicious",
+      "wise"
+    ],
+    "source": [
+      {
+        "title": "Bloxodes: Relics",
+        "url": "https://bloxodes.com/wiki/fisch/relics"
+      },
+      {
+        "title": "rblxguide: How to Get Relics",
+        "url": "https://rblxguide.com/games/fisch/updates/how-to-get-relics"
+      },
+      {
+        "title": "Fisch Wiki: Enchanting",
+        "url": "https://fischipedia.org/wiki/Enchanting"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "twisted-relic",
+    "name": "Twisted Relic",
+    "category": "Twisted",
+    "rarity": null,
+    "image": "assets/images/relics/twisted-relic.png",
+    "description": "Efek besar disertai penalti.",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": 21,
+      "maxWeight": null,
+      "valuePerKg": 619.05,
+      "averageValue": 13000,
+      "baseXp": null
+    },
+    "obtainMethod": "Beli dari Merlin seharga 500.000C$ (cooldown 30 menit).",
+    "location": null,
+    "availability": "Obtainable",
+    "limited": false,
+    "dropChance": "Tidak bisa dipancing secara normal",
+    "eventInfo": null,
+    "notes": null,
+    "enchantments": [
+      "rage",
+      "greed",
+      "fractured",
+      "pharaohs-curse",
+      "putrid",
+      "weak",
+      "wobbly",
+      "affix-twisted",
+      "affix-crested"
+    ],
+    "source": [
+      {
+        "title": "rblxguide: How to Get Relics",
+        "url": "https://rblxguide.com/games/fisch/updates/how-to-get-relics"
+      },
+      {
+        "title": "Fisch Wiki: Enchanting",
+        "url": "https://fischipedia.org/wiki/Enchanting"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "sovereign-relic",
+    "name": "Sovereign Relic",
+    "category": "Sovereign",
+    "rarity": null,
+    "image": "assets/images/relics/sovereign-relic.png",
+    "description": "Dipakai untuk Sovereign enchant (mengisi primary dan secondary).",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": 75,
+      "maxWeight": null,
+      "valuePerKg": 400,
+      "averageValue": 30000,
+      "baseXp": 15000
+    },
+    "obtainMethod": "Memancing; Sovereign Beam Pool saat event Sovereign; Elder Kaito (500.000C$ saat tersedia).",
+    "location": "Semua perairan",
+    "availability": "Obtainable",
+    "limited": false,
+    "dropChance": "1/10.000; 1/150 di Sovereign Beam Pool",
+    "eventInfo": null,
+    "notes": null,
+    "enchantments": [
+      "steady-crown",
+      "glimmering-crown",
+      "stonewake-crown",
+      "immortal-might",
+      "magnitude-might",
+      "swift-might",
+      "menacing-spirit",
+      "starforged-spirit",
+      "propensity-spirit"
+    ],
+    "source": [
+      {
+        "title": "Fisch Wiki: Sovereign Relic",
+        "url": "https://fischipedia.org/wiki/Sovereign_Relic"
+      },
+      {
+        "title": "Fisch Wiki: Enchanting",
+        "url": "https://fischipedia.org/wiki/Enchanting"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "song-of-the-deep",
+    "name": "Song of the Deep",
+    "category": "Quest",
+    "rarity": null,
+    "image": "assets/images/relics/song-of-the-deep.png",
+    "description": "Relic quest untuk Blessed Song.",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": null,
+      "maxWeight": null,
+      "valuePerKg": null,
+      "averageValue": null,
+      "baseXp": null
+    },
+    "obtainMethod": "Serahkan Moby atau Humpback Whale ke Captain Ahab.",
+    "location": null,
+    "availability": "Quest",
+    "limited": false,
+    "dropChance": null,
+    "eventInfo": null,
+    "notes": null,
+    "enchantments": [
+      "blessed-song"
+    ],
+    "source": [
+      {
+        "title": "rblxguide: How to Get Relics",
+        "url": "https://rblxguide.com/games/fisch/updates/how-to-get-relics"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "invincible-relic",
+    "name": "Invincible Relic",
+    "category": "Quest",
+    "rarity": null,
+    "image": "assets/images/relics/invincible-relic.png",
+    "description": "Relic quest untuk Invincible.",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": null,
+      "maxWeight": null,
+      "valuePerKg": null,
+      "averageValue": null,
+      "baseXp": null
+    },
+    "obtainMethod": "Serahkan Ancient Megalodon ke Apprentice Archeologist.",
+    "location": null,
+    "availability": "Quest",
+    "limited": false,
+    "dropChance": null,
+    "eventInfo": null,
+    "notes": null,
+    "enchantments": [
+      "invincible"
+    ],
+    "source": [
+      {
+        "title": "rblxguide: How to Get Relics",
+        "url": "https://rblxguide.com/games/fisch/updates/how-to-get-relics"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "limited-relic",
+    "name": "Event Relics (kelompok)",
+    "category": "Limited / Event",
+    "rarity": null,
+    "image": "assets/images/relics/limited-relic.png",
+    "description": "Kelompok relic event (Cupid, Santa, Eerie, dan lainnya).",
+    "stats": {
+      "minWeight": null,
+      "averageWeight": null,
+      "maxWeight": null,
+      "valuePerKg": null,
+      "averageValue": null,
+      "baseXp": null
+    },
+    "obtainMethod": "Hadiah event. Sebagian besar event sudah berakhir.",
+    "location": null,
+    "availability": "Terbatas",
+    "limited": true,
+    "dropChance": null,
+    "eventInfo": null,
+    "notes": "Digabung sebagai satu entri sampai data tiap relic diperiksa.",
+    "enchantments": [
+      "eerie",
+      "frightful",
+      "spooky",
+      "peppermint",
+      "merry",
+      "gingerbread",
+      "santa",
+      "cupid",
+      "valentines",
+      "beached",
+      "paradise",
+      "tropical",
+      "doomed",
+      "eldritch",
+      "grim",
+      "vile",
+      "affix-frightful",
+      "affix-spooky",
+      "affix-eerie",
+      "affix-festive",
+      "affix-santa",
+      "affix-cupid",
+      "affix-valentines",
+      "affix-paradise",
+      "affix-beached",
+      "affix-tropical"
+    ],
+    "source": [
+      {
+        "title": "FischCalculator: Enchantments",
+        "url": "https://fischcalculator.com/guides/enchantments/"
+      },
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "verified": false,
+    "lastUpdated": "2026-12-31"
+  }
+]

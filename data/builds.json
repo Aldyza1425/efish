@@ -1,0 +1,509 @@
+[
+  {
+    "id": "halibut-harpoon-hunting",
+    "rodId": "halibut-harpoon",
+    "name": "Halibut Hunting",
+    "role": "hunting",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified",
+      "affix-crested"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic",
+      "twisted-relic"
+    ],
+    "explanation": "Starforged memberi Forced Progress dan Resilience untuk ikan dengan mekanik khusus. Sanctified menambah Progress dan True Progress Speed, Crested memperlambat ikan sehingga harpoon dan reeling lebih mudah dikendalikan.",
+    "strengths": [
+      "Forced dan True Progress Speed",
+      "Ikan 15% lebih lambat",
+      "Weight +65% menumpuk dengan passive +20%"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit",
+      "Tidak menambah Luck"
+    ],
+    "alternatives": [
+      "Blessed Song untuk Progress + True Progress tanpa Sovereign"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "halibut-harpoon-money",
+    "rodId": "halibut-harpoon",
+    "name": "Halibut Money Making",
+    "role": "money",
+    "primaryEnchantmentId": "greed",
+    "secondaryEnchantmentId": "sea-prince",
+    "sovereignEnchantmentId": null,
+    "affixIds": [],
+    "requiredRelicIds": [
+      "twisted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Passive Halibut sudah memberi +20% berat dan finisher 1,7x. Greed dan Sea Prince menambah berat lagi sehingga nilai jual tiap ikan naik.",
+    "strengths": [
+      "Berat ikan +65% total dari enchant",
+      "Lebih murah daripada Sovereign"
+    ],
+    "weaknesses": [
+      "Greed: Lure Speed -30% dan Progress -5%"
+    ],
+    "alternatives": [
+      "Starforged Spirit (+65% weight tanpa penalti Lure)"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "Beebom: Rods Fischmas 2026",
+        "url": "https://beebom.com/best-fisch-rods-to-wish-fischmas-2026-update/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "halibut-harpoon-mutation",
+    "rodId": "halibut-harpoon",
+    "name": "Halibut Quantum",
+    "role": "mutation",
+    "primaryEnchantmentId": "quantum",
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": null,
+    "affixIds": [],
+    "requiredRelicIds": [
+      "exalted-relic"
+    ],
+    "explanation": "Quantum menambah mutasi Subspace dan Resilience. Passive Halibut juga memberi mutasi, sehingga aturan prioritas mutasi game berlaku.",
+    "strengths": [
+      "Peluang mutasi tambahan",
+      "+25% Resilience"
+    ],
+    "weaknesses": [
+      "Peluang mutasi tidak bisa dijumlahkan dengan passive"
+    ],
+    "alternatives": [
+      "Clever untuk grinding XP"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "experimental",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischDB: Halibut Harpoon",
+        "url": "https://fischdb.com/rods/halibut-harpoon"
+      },
+      {
+        "title": "FischCalculator: Enchantments",
+        "url": "https://fischcalculator.com/guides/enchantments/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "black-fairy-money",
+    "rodId": "black-fairy",
+    "name": "Black Fairy Money & Souls",
+    "role": "money",
+    "primaryEnchantmentId": "greed",
+    "secondaryEnchantmentId": "sea-prince",
+    "sovereignEnchantmentId": null,
+    "affixIds": [],
+    "requiredRelicIds": [
+      "twisted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Berat ikan dibayar dua kali pada rod ini (ikan dan soul), jadi bonus berat paling bernilai.",
+    "strengths": [
+      "Weight tinggi dihitung dua kali"
+    ],
+    "weaknesses": [
+      "Penalti Lure Speed dari Greed"
+    ],
+    "alternatives": [
+      "Empyrean untuk tangkapan lebih mudah"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "CixGaming: Black Fairy Enchants",
+        "url": "https://cixgaming.com/articles/fisch-black-fairy-best-enchants/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "black-fairy-hunting",
+    "rodId": "black-fairy",
+    "name": "Black Fairy Hunt Trigger",
+    "role": "hunting",
+    "primaryEnchantmentId": "ferocious",
+    "secondaryEnchantmentId": "vicious",
+    "sovereignEnchantmentId": null,
+    "affixIds": [],
+    "requiredRelicIds": [
+      "exalted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Disturbance tinggi untuk memicu lebih banyak hunt.",
+    "strengths": [
+      "Disturbance +5",
+      "+10% Progress"
+    ],
+    "weaknesses": [
+      "Tidak menambah berat atau Luck"
+    ],
+    "alternatives": [],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "CixGaming: Black Fairy Enchants",
+        "url": "https://cixgaming.com/articles/fisch-black-fairy-best-enchants/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "black-fairy-sovereign",
+    "rodId": "black-fairy",
+    "name": "Black Fairy Sovereign",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified",
+      "affix-crested"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic",
+      "twisted-relic"
+    ],
+    "explanation": "Pilihan Sovereign dari daftar rod wiki: berat, progress, dan ikan yang lebih lambat menutup Control dan Resilience rod yang rendah.",
+    "strengths": [
+      "Weight +65%",
+      "Kontrol ikan lebih mudah"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Herculean bila sering kehilangan ikan"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      },
+      {
+        "title": "CixGaming: Black Fairy Enchants",
+        "url": "https://cixgaming.com/articles/fisch-black-fairy-best-enchants/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "masterline-sovereign",
+    "rodId": "masterline",
+    "name": "Starforged Masterline Rod",
+    "role": "progress",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified",
+      "affix-twisted"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic",
+      "twisted-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Twisted menambah Progress Speed besar; penalti Control ditopang Control dasar 0,2.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit",
+      "Control -0,1 dari Twisted"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "olympian-godbreaker-sovereign",
+    "rodId": "olympian-godbreaker",
+    "name": "Starforged Olympian Godbreaker",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified",
+      "affix-crested"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic",
+      "twisted-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Crested memperlambat ikan, membantu Resilience rod yang hanya 19,81%.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "requiem-sovereign",
+    "rodId": "requiem",
+    "name": "Starforged Requiem",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified",
+      "affix-crested"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic",
+      "twisted-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Crested memperlambat ikan tanpa mengurangi Control.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "fabulous-rod-sovereign",
+    "rodId": "fabulous-rod",
+    "name": "Starforged Fabulous Rod",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Sanctified menambah Progress di atas stab bawaan.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "dreambreaker-sovereign",
+    "rodId": "dreambreaker",
+    "name": "Starforged Dreambreaker",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Sanctified menambah Progress tanpa penalti.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  },
+  {
+    "id": "elder-mossripper-sovereign",
+    "rodId": "elder-mossripper",
+    "name": "Starforged Elder Mossripper",
+    "role": "all-rounder",
+    "primaryEnchantmentId": null,
+    "secondaryEnchantmentId": null,
+    "sovereignEnchantmentId": "starforged-spirit",
+    "affixIds": [
+      "affix-sanctified"
+    ],
+    "requiredRelicIds": [
+      "sovereign-relic",
+      "enchant-relic",
+      "exalted-relic",
+      "cosmic-relic"
+    ],
+    "explanation": "Kombinasi yang dipakai daftar pilihan rod Fisch Wiki menurut FischCalculator. Weight Starforged melengkapi bonus berat bawaan.",
+    "strengths": [
+      "Weight +65%",
+      "Forced Progress Speed",
+      "Affix menambah efisiensi"
+    ],
+    "weaknesses": [
+      "Butuh 4 jenis relic untuk enchant utama dan 3 pilar",
+      "Hasil acak 1 dari 3 di set Spirit"
+    ],
+    "alternatives": [
+      "Magnitude Might bila belum punya Cosmic Relic"
+    ],
+    "bait": null,
+    "location": null,
+    "status": "community",
+    "verified": false,
+    "gameVersion": null,
+    "source": [
+      {
+        "title": "FischCalculator: Sovereign Enchants",
+        "url": "https://fischcalculator.com/guides/enchantments/sovereign/"
+      }
+    ],
+    "lastUpdated": "2026-12-31"
+  }
+]

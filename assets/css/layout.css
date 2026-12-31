@@ -1,0 +1,10 @@
+body{background:radial-gradient(1200px 500px at 50% -150px,#12304a 0,transparent 70%),var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3{font-family:var(--head);line-height:1.2}h1{font-size:2rem;margin-bottom:.5rem}h2{font-size:1.35rem;margin:2rem 0 1rem}h3{font-size:1.05rem}
+.container{width:min(1140px,100% - 2rem);margin-inline:auto}main{flex:1;padding:2rem 0 3rem;width:min(1140px,100% - 2rem);margin-inline:auto}
+.navbar{position:sticky;top:0;z-index:10;background:rgba(11,17,24,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:1rem}
+.brand{font-family:var(--head);font-weight:700;color:var(--text)}.brand span{color:var(--aqua)}
+.nav-links{display:flex;gap:.25rem;flex-wrap:wrap}.nav-links a{color:var(--muted);padding:.45rem .7rem;border-radius:8px;font-size:.92rem}.nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--surface)}
+.btn.menu-btn{display:none}footer{border-top:1px solid var(--border);padding:1.5rem 0;color:var(--muted);font-size:.85rem;background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:start}
